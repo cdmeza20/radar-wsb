@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:25:08+00:00",
+ "generated_at": "2026-11-30T22:34:10+00:00",
  "source": "apewisdom",
  "subreddits": [
   "wallstreetbets"
@@ -23,18 +23,18 @@
   {
    "ticker": "NVDA",
    "name": "NVIDIA",
-   "mentions": 119,
+   "mentions": 497,
    "unique_authors": null,
-   "upvotes": 702,
+   "upvotes": 1241,
    "cashtag_pct": null,
-   "prev_24h": 39,
+   "prev_24h": 47,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 150.49,
-    "chg_1d": 0.8,
-    "chg_5d": 3.09,
-    "asof": "2026-11-27"
+    "last": 152.55,
+    "chg_1d": 1.37,
+    "chg_5d": 21.52,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -99,27 +99,27 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 119
+     "mentions": 497
     }
    ],
    "baseline": 323.0,
-   "ratio": 0.37
+   "ratio": 1.54
   },
   {
    "ticker": "SPY",
    "name": "SPDR S&amp;P 500 ETF Trust",
-   "mentions": 86,
+   "mentions": 208,
    "unique_authors": null,
-   "upvotes": 220,
+   "upvotes": 492,
    "cashtag_pct": null,
-   "prev_24h": 55,
+   "prev_24h": 54,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 728.32,
-    "chg_1d": 1.62,
-    "chg_5d": 1.74,
-    "asof": "2026-11-27"
+    "last": 732.92,
+    "chg_1d": 0.63,
+    "chg_5d": 6.25,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -184,27 +184,27 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 86
+     "mentions": 208
     }
    ],
    "baseline": 195.1,
-   "ratio": 0.44
+   "ratio": 1.07
   },
   {
    "ticker": "MU",
    "name": "Micron Technology",
-   "mentions": 35,
+   "mentions": 99,
    "unique_authors": null,
-   "upvotes": 109,
+   "upvotes": 161,
    "cashtag_pct": null,
    "prev_24h": 15,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 646.95,
-    "chg_1d": 7.6,
-    "chg_5d": -6.3,
-    "asof": "2026-11-27"
+    "last": 690.46,
+    "chg_1d": 6.73,
+    "chg_5d": 16.14,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -269,27 +269,27 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 35
+     "mentions": 99
     }
    ],
    "baseline": 65.6,
-   "ratio": 0.53
+   "ratio": 1.51
   },
   {
    "ticker": "QQQ",
    "name": "Invesco QQQ ETF",
-   "mentions": 35,
+   "mentions": 95,
    "unique_authors": null,
-   "upvotes": 489,
+   "upvotes": 204,
    "cashtag_pct": null,
-   "prev_24h": 15,
+   "prev_24h": 19,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 650.99,
-    "chg_1d": 2.69,
-    "chg_5d": 0.92,
-    "asof": "2026-11-27"
+    "last": 658.15,
+    "chg_1d": 1.1,
+    "chg_5d": 8.17,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -354,27 +354,27 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 35
+     "mentions": 95
     }
    ],
    "baseline": 96.6,
-   "ratio": 0.36
+   "ratio": 0.98
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
-   "mentions": 27,
+   "mentions": 90,
    "unique_authors": null,
-   "upvotes": 164,
+   "upvotes": 407,
    "cashtag_pct": null,
-   "prev_24h": 1,
+   "prev_24h": 6,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 400.0,
-    "chg_1d": 5.22,
-    "chg_5d": 6.83,
-    "asof": "2026-11-27"
+    "last": 413.73,
+    "chg_1d": 3.43,
+    "chg_5d": 19.64,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -439,877 +439,27 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 27
+     "mentions": 90
     }
    ],
    "baseline": 19.4,
-   "ratio": 1.39
+   "ratio": 4.63
   },
   {
-   "ticker": "SNDK",
-   "name": "Sandisk",
-   "mentions": 21,
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 74,
    "unique_authors": null,
-   "upvotes": 45,
-   "cashtag_pct": null,
-   "prev_24h": 12,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 94.39,
-    "chg_1d": -2.71,
-    "chg_5d": null,
-    "asof": "2026-11-19"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 51
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 70
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 43
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 44
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 169
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 67
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 62
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 113
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 47
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 51
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 12
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 21
-    }
-   ],
-   "baseline": 45.9,
-   "ratio": 0.46
-  },
-  {
-   "ticker": "SPCX",
-   "name": "SpaceX",
-   "mentions": 20,
-   "unique_authors": null,
-   "upvotes": 1326,
-   "cashtag_pct": null,
-   "prev_24h": 9,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 133.59,
-    "chg_1d": 4.83,
-    "chg_5d": -3.5,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 40
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 52
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 67
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 79
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 131
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 73
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 32
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 46
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 47
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 41
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 15
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 20
-    }
-   ],
-   "baseline": 25.3,
-   "ratio": 0.79
-  },
-  {
-   "ticker": "AMD",
-   "name": "AMD",
-   "mentions": 16,
-   "unique_authors": null,
-   "upvotes": 69,
-   "cashtag_pct": null,
-   "prev_24h": 16,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 424.54,
-    "chg_1d": 4.56,
-    "chg_5d": -13.22,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 42
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 75
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 86
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 169
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 465
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 271
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 83
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 30
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 31
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 114
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 115
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 63
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 45
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 16
-    }
-   ],
-   "baseline": 57.3,
-   "ratio": 0.28
-  },
-  {
-   "ticker": "VOO",
-   "name": "Vanguard S&amp;P 500 ETF",
-   "mentions": 16,
-   "unique_authors": null,
-   "upvotes": 474,
-   "cashtag_pct": null,
-   "prev_24h": 4,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 669.79,
-    "chg_1d": 1.66,
-    "chg_5d": 1.79,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 43
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 39
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 75
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 73
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 34
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 26
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 58
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 60
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 16
-    }
-   ],
-   "baseline": 29.4,
-   "ratio": 0.54
-  },
-  {
-   "ticker": "MSTR",
-   "name": "MicroStrategy",
-   "mentions": 16,
-   "unique_authors": null,
-   "upvotes": 49,
-   "cashtag_pct": null,
-   "prev_24h": 10,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 81.62,
-    "chg_1d": 2.08,
-    "chg_5d": -5.24,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 23
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 24
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 37
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 39
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 16
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 12
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 23
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 29
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 10
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 16
-    }
-   ],
-   "baseline": 14.9,
-   "ratio": 1.08
-  },
-  {
-   "ticker": "SOXL",
-   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
-   "mentions": 15,
-   "unique_authors": null,
-   "upvotes": 35,
-   "cashtag_pct": null,
-   "prev_24h": 11,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 36.57,
-    "chg_1d": 14.21,
-    "chg_5d": -19.27,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 29
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 30
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 36
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 47
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 86
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 72
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 31
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 66
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 114
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 49
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 35
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 15
-    }
-   ],
-   "baseline": 45.3,
-   "ratio": 0.33
-  },
-  {
-   "ticker": "NBIS",
-   "name": "Nebius Group",
-   "mentions": 15,
-   "unique_authors": null,
-   "upvotes": 26,
-   "cashtag_pct": null,
-   "prev_24h": 15,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 89.46,
-    "chg_1d": 5.26,
-    "chg_5d": -7.7,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 84
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 60
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 106
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 79
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 109
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 40
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 20
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 52
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 16
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 29
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 14
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 15
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 15
-    }
-   ],
-   "baseline": 23.9,
-   "ratio": 0.63
-  },
-  {
-   "ticker": "DTE",
-   "name": "DTE Energy",
-   "mentions": 14,
-   "unique_authors": null,
-   "upvotes": 40,
-   "cashtag_pct": null,
-   "prev_24h": 14,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 137.9,
-    "chg_1d": 0.1,
-    "chg_5d": 1.3,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 36
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 43
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 42
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 56
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 71
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 39
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 34
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 54
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 71
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 59
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 38
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 14
-    }
-   ],
-   "baseline": 39.7,
-   "ratio": 0.35
-  },
-  {
-   "ticker": "MAGA",
-   "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
-   "mentions": 11,
-   "unique_authors": null,
-   "upvotes": 22,
-   "cashtag_pct": null,
-   "prev_24h": 9,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 56.81,
-    "chg_1d": 0.85,
-    "chg_5d": 3.18,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 19
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 12
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 11
-    }
-   ],
-   "baseline": 7.7,
-   "ratio": 1.43
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple",
-   "mentions": 10,
-   "unique_authors": null,
-   "upvotes": 13,
-   "cashtag_pct": null,
-   "prev_24h": 5,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 358.54,
-    "chg_1d": 0.83,
-    "chg_5d": 2.67,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 32
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 34
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 80
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 38
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 85
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 86
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 34
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 5
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 10
-    }
-   ],
-   "baseline": 34.6,
-   "ratio": 0.29
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "mentions": 10,
-   "unique_authors": null,
-   "upvotes": 69,
+   "upvotes": 197,
    "cashtag_pct": null,
    "prev_24h": 2,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 254.12,
-    "chg_1d": 3.96,
-    "chg_5d": -1.26,
-    "asof": "2026-11-27"
+    "last": 295.16,
+    "chg_1d": 7.35,
+    "chg_5d": 11.26,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -1318,11 +468,11 @@
     },
     {
      "date": "2026-11-16",
-     "mentions": 17
+     "mentions": 64
     },
     {
      "date": "2026-11-17",
-     "mentions": 0
+     "mentions": 58
     },
     {
      "date": "2026-11-18",
@@ -1330,294 +480,39 @@
     },
     {
      "date": "2026-11-19",
-     "mentions": 67
+     "mentions": 74
     },
     {
      "date": "2026-11-20",
-     "mentions": 34
+     "mentions": 99
     },
     {
      "date": "2026-11-21",
-     "mentions": 26
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 10
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-25",
      "mentions": 30
     },
     {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 10
-    }
-   ],
-   "baseline": 9.7,
-   "ratio": 1.03
-  },
-  {
-   "ticker": "IQ",
-   "name": "iQIYI",
-   "mentions": 10,
-   "unique_authors": null,
-   "upvotes": 299,
-   "cashtag_pct": null,
-   "prev_24h": 6,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 0.5,
-    "chg_1d": -1.58,
-    "chg_5d": -10.29,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
      "date": "2026-11-22",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 14
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 10
-    }
-   ],
-   "baseline": 7.0,
-   "ratio": 1.43
-  },
-  {
-   "ticker": "IT",
-   "name": "Gartner",
-   "mentions": 9,
-   "unique_authors": null,
-   "upvotes": 11,
-   "cashtag_pct": null,
-   "prev_24h": 8,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 186.56,
-    "chg_1d": 0.95,
-    "chg_5d": 8.28,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 31
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 60
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 37
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 36
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 69
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 23
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 12
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 29
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 36
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 22
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 9
-    }
-   ],
-   "baseline": 18.0,
-   "ratio": 0.5
-  },
-  {
-   "ticker": "AM",
-   "name": "Antero Midstream",
-   "mentions": 9,
-   "unique_authors": null,
-   "upvotes": 21,
-   "cashtag_pct": null,
-   "prev_24h": 4,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 20.72,
-    "chg_1d": 0.48,
-    "chg_5d": 3.14,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
      "mentions": 7
     },
     {
-     "date": "2026-11-16",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 32
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 30
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 36
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 45
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 11
-    },
-    {
      "date": "2026-11-23",
-     "mentions": 13
+     "mentions": 7
     },
     {
      "date": "2026-11-24",
-     "mentions": 30
+     "mentions": 31
     },
     {
      "date": "2026-11-25",
-     "mentions": 47
+     "mentions": 50
     },
     {
      "date": "2026-11-26",
-     "mentions": 18
+     "mentions": 19
     },
     {
      "date": "2026-11-27",
-     "mentions": 18
+     "mentions": 28
     },
     {
      "date": "2026-11-28",
@@ -1629,197 +524,27 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 9
+     "mentions": 74
     }
    ],
-   "baseline": 18.6,
-   "ratio": 0.48
-  },
-  {
-   "ticker": "AGI",
-   "name": "Alamos Gold",
-   "mentions": 8,
-   "unique_authors": null,
-   "upvotes": 97,
-   "cashtag_pct": null,
-   "prev_24h": 6,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 27.86,
-    "chg_1d": 6.01,
-    "chg_5d": 7.28,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 14
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 14
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 15
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 8
-    }
-   ],
-   "baseline": 3.6,
-   "ratio": 2.24
-  },
-  {
-   "ticker": "RDDT",
-   "name": "Reddit",
-   "mentions": 8,
-   "unique_authors": null,
-   "upvotes": 16,
-   "cashtag_pct": null,
-   "prev_24h": 1,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 93.83,
-    "chg_1d": 2.54,
-    "chg_5d": 4.39,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 15
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 8
-    }
-   ],
-   "baseline": 1.1,
-   "ratio": 7.0
+   "baseline": 19.9,
+   "ratio": 3.73
   },
   {
    "ticker": "GOOG",
    "name": "Alphabet (Google)",
-   "mentions": 6,
+   "mentions": 72,
    "unique_authors": null,
-   "upvotes": 15,
+   "upvotes": 161,
    "cashtag_pct": null,
    "prev_24h": 5,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 272.44,
-    "chg_1d": 0.54,
-    "chg_5d": 0.52,
-    "asof": "2026-11-27"
+    "last": 291.78,
+    "chg_1d": 7.1,
+    "chg_5d": 10.52,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -1884,238 +609,68 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 6
+     "mentions": 72
     }
    ],
    "baseline": 22.7,
-   "ratio": 0.26
+   "ratio": 3.17
   },
   {
-   "ticker": "ASML",
-   "name": "ASML",
-   "mentions": 6,
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "mentions": 65,
    "unique_authors": null,
-   "upvotes": 11,
+   "upvotes": 1529,
    "cashtag_pct": null,
-   "prev_24h": 7,
+   "prev_24h": 11,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 1325.82,
-    "chg_1d": 1.75,
-    "chg_5d": -2.24,
-    "asof": "2026-11-27"
+    "last": 137.92,
+    "chg_1d": 3.24,
+    "chg_5d": 7.93,
+    "asof": "2026-11-30"
    },
    "history": [
     {
      "date": "2026-11-15",
-     "mentions": 14
+     "mentions": 40
     },
     {
      "date": "2026-11-16",
-     "mentions": 0
+     "mentions": 52
     },
     {
      "date": "2026-11-17",
-     "mentions": 0
+     "mentions": 67
     },
     {
      "date": "2026-11-18",
-     "mentions": 0
+     "mentions": 79
     },
     {
      "date": "2026-11-19",
-     "mentions": 0
+     "mentions": 131
     },
     {
      "date": "2026-11-20",
-     "mentions": 0
+     "mentions": 73
     },
     {
      "date": "2026-11-21",
-     "mentions": 14
+     "mentions": 32
     },
     {
      "date": "2026-11-22",
-     "mentions": 8
+     "mentions": 9
     },
     {
      "date": "2026-11-23",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
      "mentions": 8
     },
     {
-     "date": "2026-11-28",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 5
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 6
-    }
-   ],
-   "baseline": 4.4,
-   "ratio": 1.35
-  },
-  {
-   "ticker": "TQQQ",
-   "name": "ProShares Trust - ProShares UltraPro QQQ",
-   "mentions": 6,
-   "unique_authors": null,
-   "upvotes": 13,
-   "cashtag_pct": null,
-   "prev_24h": 5,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 48.85,
-    "chg_1d": 7.88,
-    "chg_5d": -0.33,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 20
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 12
-    },
-    {
      "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 22
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 11
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 6
-    }
-   ],
-   "baseline": 7.6,
-   "ratio": 0.79
-  },
-  {
-   "ticker": "ASTS",
-   "name": "AST SpaceMobile",
-   "mentions": 6,
-   "unique_authors": null,
-   "upvotes": 145,
-   "cashtag_pct": null,
-   "prev_24h": 5,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 26.85,
-    "chg_1d": 3.19,
-    "chg_5d": 5.09,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 16
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 53
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 90
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 31
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 30
-    },
-    {
-     "date": "2026-11-20",
      "mentions": 46
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 19
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 17
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
     },
     {
      "date": "2026-11-25",
@@ -2123,208 +678,129 @@
     },
     {
      "date": "2026-11-26",
-     "mentions": 40
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 6
-    }
-   ],
-   "baseline": 16.7,
-   "ratio": 0.36
-  },
-  {
-   "ticker": "NP",
-   "name": "Neenah",
-   "mentions": 6,
-   "unique_authors": null,
-   "upvotes": 21,
-   "cashtag_pct": null,
-   "prev_24h": 18,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 28.51,
-    "chg_1d": 0.74,
-    "chg_5d": 0.42,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 13
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 25
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 19
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 6
-    }
-   ],
-   "baseline": 9.1,
-   "ratio": 0.66
-  },
-  {
-   "ticker": "CRWV",
-   "name": "CoreWeave",
-   "mentions": 6,
-   "unique_authors": null,
-   "upvotes": 21,
-   "cashtag_pct": null,
-   "prev_24h": 1,
-   "sentiment": null,
-   "samples": [],
-   "price": {
-    "last": 44.15,
-    "chg_1d": 3.71,
-    "chg_5d": -1.69,
-    "asof": "2026-11-27"
-   },
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 32
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 20
-    },
-    {
-     "date": "2026-11-20",
      "mentions": 41
     },
     {
-     "date": "2026-11-21",
-     "mentions": 16
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 20
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 18
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 33
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 17
-    },
-    {
      "date": "2026-11-27",
-     "mentions": 8
+     "mentions": 15
     },
     {
      "date": "2026-11-28",
-     "mentions": 0
+     "mentions": 11
     },
     {
      "date": "2026-11-29",
-     "mentions": 0
+     "mentions": 9
     },
     {
      "date": "2026-11-30",
-     "mentions": 6
+     "mentions": 65
     }
    ],
-   "baseline": 10.9,
-   "ratio": 0.55
+   "baseline": 25.3,
+   "ratio": 2.57
   },
   {
-   "ticker": "AES",
-   "name": "AES",
-   "mentions": 5,
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "mentions": 55,
    "unique_authors": null,
-   "upvotes": 109,
+   "upvotes": 127,
    "cashtag_pct": null,
    "prev_24h": 1,
    "sentiment": null,
    "samples": [],
+   "price": {
+    "last": 89.83,
+    "chg_1d": -4.84,
+    "chg_5d": null,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 11
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 51
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 70
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 43
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 44
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 169
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 67
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 62
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 113
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 47
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 51
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 12
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 55
+    }
+   ],
+   "baseline": 45.9,
+   "ratio": 1.2
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "mentions": 54,
+   "unique_authors": null,
+   "upvotes": 142,
+   "cashtag_pct": null,
+   "prev_24h": null,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 192.42,
+    "chg_1d": 18.03,
+    "chg_5d": 35.14,
+    "asof": "2026-11-30"
+   },
    "history": [
     {
      "date": "2026-11-15",
@@ -2388,27 +864,452 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 5
+     "mentions": 54
     }
    ],
    "baseline": 0.0,
-   "ratio": 5.0
+   "ratio": 54.0
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "mentions": 53,
+   "unique_authors": null,
+   "upvotes": 85,
+   "cashtag_pct": null,
+   "prev_24h": 7,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 354.0,
+    "chg_1d": -1.27,
+    "chg_5d": 3.34,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 32
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 34
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 80
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 38
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 8
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 85
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 86
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 34
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 21
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 5
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 4
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 53
+    }
+   ],
+   "baseline": 34.6,
+   "ratio": 1.53
+  },
+  {
+   "ticker": "NBIS",
+   "name": "Nebius Group",
+   "mentions": 45,
+   "unique_authors": null,
+   "upvotes": 79,
+   "cashtag_pct": null,
+   "prev_24h": 7,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 95.33,
+    "chg_1d": 6.56,
+    "chg_5d": 17.24,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 84
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 60
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 106
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 79
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 109
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 40
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 17
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 21
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 52
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 16
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 29
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 14
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 15
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 45
+    }
+   ],
+   "baseline": 23.9,
+   "ratio": 1.89
+  },
+  {
+   "ticker": "MSTR",
+   "name": "MicroStrategy",
+   "mentions": 42,
+   "unique_authors": null,
+   "upvotes": 98,
+   "cashtag_pct": null,
+   "prev_24h": 5,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 79.55,
+    "chg_1d": -2.54,
+    "chg_5d": 2.25,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 23
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 24
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 37
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 39
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 16
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 12
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 23
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 29
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 10
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 11
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 11
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 8
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 42
+    }
+   ],
+   "baseline": 14.9,
+   "ratio": 2.83
+  },
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 39,
+   "unique_authors": null,
+   "upvotes": 139,
+   "cashtag_pct": null,
+   "prev_24h": 5,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 427.78,
+    "chg_1d": 0.76,
+    "chg_5d": 0.8,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 42
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 75
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 86
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 169
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 465
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 271
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 83
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 30
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 31
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 114
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 115
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 63
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 45
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 6
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 39
+    }
+   ],
+   "baseline": 57.3,
+   "ratio": 0.68
+  },
+  {
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "mentions": 38,
+   "unique_authors": null,
+   "upvotes": 275,
+   "cashtag_pct": null,
+   "prev_24h": 11,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 137.44,
+    "chg_1d": -0.33,
+    "chg_5d": 1.12,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 8
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 36
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 43
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 42
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 56
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 71
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 39
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 21
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 34
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 54
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 71
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 59
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 38
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 38
+    }
+   ],
+   "baseline": 39.7,
+   "ratio": 0.96
   },
   {
    "ticker": "ET",
    "name": "Energy Transfer Partners",
-   "mentions": 5,
+   "mentions": 32,
    "unique_authors": null,
-   "upvotes": 9,
+   "upvotes": 51,
    "cashtag_pct": null,
    "prev_24h": 2,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 18.96,
-    "chg_1d": 0.8,
-    "chg_5d": -0.78,
-    "asof": "2026-11-27"
+    "last": 19.23,
+    "chg_1d": 1.42,
+    "chg_5d": 3.33,
+    "asof": "2026-11-30"
    },
    "history": [
     {
@@ -2473,319 +1374,167 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 5
+     "mentions": 32
     }
    ],
    "baseline": 20.3,
-   "ratio": 0.25
+   "ratio": 1.58
   },
   {
-   "ticker": "GME",
-   "name": "GameStop",
-   "mentions": 5,
+   "ticker": "SOXL",
+   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+   "mentions": 30,
    "unique_authors": null,
-   "upvotes": 13,
+   "upvotes": 54,
    "cashtag_pct": null,
-   "prev_24h": 4,
+   "prev_24h": 10,
    "sentiment": null,
    "samples": [],
    "price": {
-    "last": 26.34,
-    "chg_1d": -2.34,
-    "chg_5d": -2.19,
-    "asof": "2026-11-27"
+    "last": 39.6,
+    "chg_1d": 8.29,
+    "chg_5d": 28.24,
+    "asof": "2026-11-30"
    },
    "history": [
     {
      "date": "2026-11-15",
-     "mentions": 8
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 15
-    },
-    {
-     "date": "2026-11-17",
      "mentions": 0
     },
     {
+     "date": "2026-11-16",
+     "mentions": 29
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 30
+    },
+    {
      "date": "2026-11-18",
-     "mentions": 21
+     "mentions": 36
     },
     {
      "date": "2026-11-19",
-     "mentions": 51
+     "mentions": 47
     },
     {
      "date": "2026-11-20",
-     "mentions": 65
+     "mentions": 86
     },
     {
      "date": "2026-11-21",
-     "mentions": 28
+     "mentions": 72
     },
     {
      "date": "2026-11-22",
-     "mentions": 14
+     "mentions": 17
     },
     {
      "date": "2026-11-23",
-     "mentions": 20
-    },
-    {
-     "date": "2026-11-24",
      "mentions": 31
     },
     {
+     "date": "2026-11-24",
+     "mentions": 66
+    },
+    {
      "date": "2026-11-25",
-     "mentions": 0
+     "mentions": 114
     },
     {
      "date": "2026-11-26",
-     "mentions": 0
+     "mentions": 49
     },
     {
      "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 6
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 5
-    }
-   ],
-   "baseline": 8.1,
-   "ratio": 0.61
-  },
-  {
-   "ticker": "ALL",
-   "name": "Allstate",
-   "mentions": 4,
-   "unique_authors": null,
-   "upvotes": 11,
-   "cashtag_pct": null,
-   "prev_24h": 5,
-   "sentiment": null,
-   "samples": [],
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 15
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 16
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 25
-    },
-    {
-     "date": "2026-11-20",
      "mentions": 35
     },
     {
-     "date": "2026-11-21",
-     "mentions": 19
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 21
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 20
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 12
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 10
-    },
-    {
      "date": "2026-11-28",
-     "mentions": 3
+     "mentions": 13
     },
     {
      "date": "2026-11-29",
-     "mentions": 4
+     "mentions": 9
     },
     {
      "date": "2026-11-30",
-     "mentions": 4
+     "mentions": 30
     }
    ],
-   "baseline": 11.0,
-   "ratio": 0.36
+   "baseline": 45.3,
+   "ratio": 0.66
   },
   {
-   "ticker": "EVER",
-   "name": "EverQuote",
-   "mentions": 4,
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "mentions": 23,
    "unique_authors": null,
-   "upvotes": 19,
+   "upvotes": 39,
    "cashtag_pct": null,
    "prev_24h": 1,
    "sentiment": null,
    "samples": [],
+   "price": {
+    "last": 47.96,
+    "chg_1d": 8.63,
+    "chg_5d": 21.39,
+    "asof": "2026-11-30"
+   },
    "history": [
     {
      "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 4
-    }
-   ],
-   "baseline": 0.0,
-   "ratio": 4.0
-  },
-  {
-   "ticker": "UP",
-   "name": "Wheels Up",
-   "mentions": 4,
-   "unique_authors": null,
-   "upvotes": 21,
-   "cashtag_pct": null,
-   "prev_24h": null,
-   "sentiment": null,
-   "samples": [],
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 12
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 16
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 27
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 9
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 10
-    },
-    {
-     "date": "2026-11-27",
      "mentions": 7
     },
     {
+     "date": "2026-11-16",
+     "mentions": 21
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 32
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 41
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 16
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 33
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 17
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 8
+    },
+    {
      "date": "2026-11-28",
      "mentions": 0
     },
@@ -2795,22 +1544,113 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 4
+     "mentions": 23
     }
    ],
-   "baseline": 3.7,
+   "baseline": 10.9,
+   "ratio": 2.12
+  },
+  {
+   "ticker": "AM",
+   "name": "Antero Midstream",
+   "mentions": 20,
+   "unique_authors": null,
+   "upvotes": 33,
+   "cashtag_pct": null,
+   "prev_24h": 7,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 20.75,
+    "chg_1d": 0.14,
+    "chg_5d": 5.17,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 32
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 30
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 36
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 45
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 11
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 30
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 47
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 4
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 20
+    }
+   ],
+   "baseline": 18.6,
    "ratio": 1.08
   },
   {
-   "ticker": "GOOGL",
-   "name": "Alphabet (Google)",
-   "mentions": 4,
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "mentions": 19,
    "unique_authors": null,
-   "upvotes": 17,
+   "upvotes": 166,
    "cashtag_pct": null,
-   "prev_24h": 4,
+   "prev_24h": 1,
    "sentiment": null,
    "samples": [],
+   "price": {
+    "last": 258.74,
+    "chg_1d": 1.82,
+    "chg_5d": 4.83,
+    "asof": "2026-11-30"
+   },
    "history": [
     {
      "date": "2026-11-15",
@@ -2818,11 +1658,11 @@
     },
     {
      "date": "2026-11-16",
-     "mentions": 64
+     "mentions": 17
     },
     {
      "date": "2026-11-17",
-     "mentions": 58
+     "mentions": 0
     },
     {
      "date": "2026-11-18",
@@ -2830,145 +1670,157 @@
     },
     {
      "date": "2026-11-19",
-     "mentions": 74
+     "mentions": 67
     },
     {
      "date": "2026-11-20",
-     "mentions": 99
+     "mentions": 34
     },
     {
      "date": "2026-11-21",
+     "mentions": 26
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 10
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 11
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 17
+    },
+    {
+     "date": "2026-11-25",
      "mentions": 30
     },
     {
-     "date": "2026-11-22",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 31
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 50
-    },
-    {
      "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 6
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 4
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
      "mentions": 19
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 28
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 4
     }
    ],
-   "baseline": 19.9,
-   "ratio": 0.2
+   "baseline": 9.7,
+   "ratio": 1.96
   },
   {
-   "ticker": "LINK",
-   "name": "Interlink Electronics",
-   "mentions": 4,
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "mentions": 15,
    "unique_authors": null,
-   "upvotes": 6,
-   "cashtag_pct": null,
-   "prev_24h": 5,
-   "sentiment": null,
-   "samples": [],
-   "history": [
-    {
-     "date": "2026-11-15",
-     "mentions": 7
-    },
-    {
-     "date": "2026-11-16",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-17",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-18",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-19",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-20",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-21",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-22",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-23",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-24",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-25",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-26",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-27",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-28",
-     "mentions": 0
-    },
-    {
-     "date": "2026-11-29",
-     "mentions": 4
-    },
-    {
-     "date": "2026-11-30",
-     "mentions": 4
-    }
-   ],
-   "baseline": 0.6,
-   "ratio": 4.0
-  },
-  {
-   "ticker": "FRMI",
-   "name": "Fermi Inc.",
-   "mentions": 4,
-   "unique_authors": null,
-   "upvotes": -1,
+   "upvotes": 27,
    "cashtag_pct": null,
    "prev_24h": 1,
    "sentiment": null,
    "samples": [],
+   "price": {
+    "last": 487.2,
+    "chg_1d": -1.15,
+    "chg_5d": 0.55,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 32
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 30
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 26
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 33
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 32
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 12
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 15
+    }
+   ],
+   "baseline": 9.6,
+   "ratio": 1.57
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "mentions": 15,
+   "unique_authors": null,
+   "upvotes": 23,
+   "cashtag_pct": null,
+   "prev_24h": 1,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 235.24,
+    "chg_1d": 8.31,
+    "chg_5d": 2.53,
+    "asof": "2026-11-30"
+   },
    "history": [
     {
      "date": "2026-11-15",
@@ -2981,6 +1833,431 @@
     {
      "date": "2026-11-17",
      "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 15
+    }
+   ],
+   "baseline": 0.0,
+   "ratio": 15.0
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "mentions": 15,
+   "unique_authors": null,
+   "upvotes": 23,
+   "cashtag_pct": null,
+   "prev_24h": 1,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 403.96,
+    "chg_1d": 10.14,
+    "chg_5d": 17.66,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 55
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 15
+    }
+   ],
+   "baseline": 0.0,
+   "ratio": 15.0
+  },
+  {
+   "ticker": "YOU",
+   "name": "CLEAR Secure",
+   "mentions": 15,
+   "unique_authors": null,
+   "upvotes": 33,
+   "cashtag_pct": null,
+   "prev_24h": 2,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 56.78,
+    "chg_1d": 1.92,
+    "chg_5d": 8.3,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 10
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 14
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 17
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 22
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 31
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 48
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 23
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 32
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 23
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 10
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 4
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 15
+    }
+   ],
+   "baseline": 13.7,
+   "ratio": 1.09
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "mentions": 14,
+   "unique_authors": null,
+   "upvotes": 26,
+   "cashtag_pct": null,
+   "prev_24h": 1,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 130.03,
+    "chg_1d": -2.33,
+    "chg_5d": 1.63,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 5
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 16
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 14
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 20
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 43
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 30
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 14
+    }
+   ],
+   "baseline": 6.9,
+   "ratio": 2.04
+  },
+  {
+   "ticker": "IT",
+   "name": "Gartner",
+   "mentions": 14,
+   "unique_authors": null,
+   "upvotes": 550,
+   "cashtag_pct": null,
+   "prev_24h": 6,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 183.96,
+    "chg_1d": -1.39,
+    "chg_5d": 5.43,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 11
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 31
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 60
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 37
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 36
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 69
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 23
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 12
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 29
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 36
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 22
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 4
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 14
+    }
+   ],
+   "baseline": 18.0,
+   "ratio": 0.78
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood",
+   "mentions": 13,
+   "unique_authors": null,
+   "upvotes": 42,
+   "cashtag_pct": null,
+   "prev_24h": 2,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 69.31,
+    "chg_1d": 2.05,
+    "chg_5d": 11.48,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 17
     },
     {
      "date": "2026-11-18",
@@ -3017,6 +2294,261 @@
     {
      "date": "2026-11-26",
      "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 13
+    }
+   ],
+   "baseline": 0.0,
+   "ratio": 13.0
+  },
+  {
+   "ticker": "NP",
+   "name": "Neenah",
+   "mentions": 13,
+   "unique_authors": null,
+   "upvotes": 34,
+   "cashtag_pct": null,
+   "prev_24h": 6,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 28.24,
+    "chg_1d": -0.95,
+    "chg_5d": 2.21,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 25
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 19
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 13
+    }
+   ],
+   "baseline": 9.1,
+   "ratio": 1.42
+  },
+  {
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "mentions": 13,
+   "unique_authors": null,
+   "upvotes": 30,
+   "cashtag_pct": null,
+   "prev_24h": 4,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 95.6,
+    "chg_1d": 1.89,
+    "chg_5d": 12.04,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 15
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 8
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 13
+    }
+   ],
+   "baseline": 1.1,
+   "ratio": 11.38
+  },
+  {
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "mentions": 11,
+   "unique_authors": null,
+   "upvotes": 173,
+   "cashtag_pct": null,
+   "prev_24h": 4,
+   "sentiment": null,
+   "samples": [],
+   "price": {
+    "last": 28.59,
+    "chg_1d": 6.48,
+    "chg_5d": 22.86,
+    "asof": "2026-11-30"
+   },
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 16
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 53
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 90
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 31
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 30
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 46
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 19
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 17
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 47
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 40
     },
     {
      "date": "2026-11-27",
@@ -3024,7 +2556,7 @@
     },
     {
      "date": "2026-11-28",
-     "mentions": 0
+     "mentions": 4
     },
     {
      "date": "2026-11-29",
@@ -3032,20 +2564,20 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 4
+     "mentions": 11
     }
    ],
-   "baseline": 1.3,
-   "ratio": 3.11
+   "baseline": 16.7,
+   "ratio": 0.66
   },
   {
-   "ticker": "INTC",
-   "name": "Intel",
-   "mentions": 3,
+   "ticker": "META",
+   "name": "Meta Platforms (Facebook)",
+   "mentions": 11,
    "unique_authors": null,
-   "upvotes": 34,
+   "upvotes": 22,
    "cashtag_pct": null,
-   "prev_24h": 4,
+   "prev_24h": 3,
    "sentiment": null,
    "samples": [],
    "history": [
@@ -3055,47 +2587,47 @@
     },
     {
      "date": "2026-11-16",
-     "mentions": 23
+     "mentions": 0
     },
     {
      "date": "2026-11-17",
-     "mentions": 36
+     "mentions": 0
     },
     {
      "date": "2026-11-18",
-     "mentions": 15
+     "mentions": 18
     },
     {
      "date": "2026-11-19",
-     "mentions": 27
+     "mentions": 20
     },
     {
      "date": "2026-11-20",
-     "mentions": 0
+     "mentions": 34
     },
     {
      "date": "2026-11-21",
-     "mentions": 0
+     "mentions": 22
     },
     {
      "date": "2026-11-22",
-     "mentions": 0
+     "mentions": 17
     },
     {
      "date": "2026-11-23",
-     "mentions": 0
+     "mentions": 15
     },
     {
      "date": "2026-11-24",
-     "mentions": 0
+     "mentions": 18
     },
     {
      "date": "2026-11-25",
-     "mentions": 0
+     "mentions": 31
     },
     {
      "date": "2026-11-26",
-     "mentions": 0
+     "mentions": 18
     },
     {
      "date": "2026-11-27",
@@ -3103,7 +2635,7 @@
     },
     {
      "date": "2026-11-28",
-     "mentions": 4
+     "mentions": 0
     },
     {
      "date": "2026-11-29",
@@ -3111,18 +2643,97 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 3
+     "mentions": 11
     }
    ],
-   "baseline": 0.6,
-   "ratio": 3.0
+   "baseline": 11.7,
+   "ratio": 0.94
+  },
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&amp;P 500 ETF",
+   "mentions": 10,
+   "unique_authors": null,
+   "upvotes": 40,
+   "cashtag_pct": null,
+   "prev_24h": 12,
+   "sentiment": null,
+   "samples": [],
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 13
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 43
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 21
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 39
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 75
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 73
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 34
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 26
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 58
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 60
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 21
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 6
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 8
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 10
+    }
+   ],
+   "baseline": 29.4,
+   "ratio": 0.34
   },
   {
    "ticker": "COST",
    "name": "Costco",
-   "mentions": 3,
+   "mentions": 9,
    "unique_authors": null,
-   "upvotes": 4,
+   "upvotes": 18,
    "cashtag_pct": null,
    "prev_24h": 1,
    "sentiment": null,
@@ -3190,20 +2801,20 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 3
+     "mentions": 9
     }
    ],
    "baseline": 6.0,
-   "ratio": 0.5
+   "ratio": 1.5
   },
   {
-   "ticker": "DOW",
-   "name": "Dow",
-   "mentions": 3,
+   "ticker": "SO",
+   "name": "Southern Company",
+   "mentions": 9,
    "unique_authors": null,
-   "upvotes": 13,
+   "upvotes": 19,
    "cashtag_pct": null,
-   "prev_24h": 3,
+   "prev_24h": 1,
    "sentiment": null,
    "samples": [],
    "history": [
@@ -3225,15 +2836,15 @@
     },
     {
      "date": "2026-11-19",
-     "mentions": 39
+     "mentions": 0
     },
     {
      "date": "2026-11-20",
-     "mentions": 29
+     "mentions": 57
     },
     {
      "date": "2026-11-21",
-     "mentions": 0
+     "mentions": 95
     },
     {
      "date": "2026-11-22",
@@ -3261,7 +2872,7 @@
     },
     {
      "date": "2026-11-28",
-     "mentions": 3
+     "mentions": 0
     },
     {
      "date": "2026-11-29",
@@ -3269,18 +2880,18 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 3
+     "mentions": 9
     }
    ],
-   "baseline": 0.4,
-   "ratio": 3.0
+   "baseline": 0.0,
+   "ratio": 9.0
   },
   {
-   "ticker": "ES",
-   "name": "Eversource Energy",
-   "mentions": 3,
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "mentions": 9,
    "unique_authors": null,
-   "upvotes": -4,
+   "upvotes": 59,
    "cashtag_pct": null,
    "prev_24h": null,
    "sentiment": null,
@@ -3312,6 +2923,85 @@
     },
     {
      "date": "2026-11-21",
+     "mentions": 34
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 9
+    }
+   ],
+   "baseline": 1.0,
+   "ratio": 9.0
+  },
+  {
+   "ticker": "ECC",
+   "name": "Eagle Point Credit Company",
+   "mentions": 9,
+   "unique_authors": null,
+   "upvotes": 56,
+   "cashtag_pct": null,
+   "prev_24h": 2,
+   "sentiment": null,
+   "samples": [],
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
      "mentions": 0
     },
     {
@@ -3336,7 +3026,7 @@
     },
     {
      "date": "2026-11-27",
-     "mentions": 6
+     "mentions": 0
     },
     {
      "date": "2026-11-28",
@@ -3348,11 +3038,327 @@
     },
     {
      "date": "2026-11-30",
-     "mentions": 3
+     "mentions": 9
     }
    ],
-   "baseline": 0.9,
-   "ratio": 3.0
+   "baseline": 0.0,
+   "ratio": 9.0
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI",
+   "mentions": 8,
+   "unique_authors": null,
+   "upvotes": 38,
+   "cashtag_pct": null,
+   "prev_24h": 1,
+   "sentiment": null,
+   "samples": [],
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 8
+    }
+   ],
+   "baseline": 0.0,
+   "ratio": 8.0
+  },
+  {
+   "ticker": "UP",
+   "name": "Wheels Up",
+   "mentions": 8,
+   "unique_authors": null,
+   "upvotes": 29,
+   "cashtag_pct": null,
+   "prev_24h": 1,
+   "sentiment": null,
+   "samples": [],
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 12
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 16
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 27
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 10
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 8
+    }
+   ],
+   "baseline": 3.7,
+   "ratio": 2.15
+  },
+  {
+   "ticker": "IREN",
+   "name": "Iris Energy",
+   "mentions": 8,
+   "unique_authors": null,
+   "upvotes": 9,
+   "cashtag_pct": null,
+   "prev_24h": 1,
+   "sentiment": null,
+   "samples": [],
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 23
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 22
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 18
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 36
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 8
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 9
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 17
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 19
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 8
+    }
+   ],
+   "baseline": 7.4,
+   "ratio": 1.08
+  },
+  {
+   "ticker": "LINK",
+   "name": "Interlink Electronics",
+   "mentions": 8,
+   "unique_authors": null,
+   "upvotes": 11,
+   "cashtag_pct": null,
+   "prev_24h": 4,
+   "sentiment": null,
+   "samples": [],
+   "history": [
+    {
+     "date": "2026-11-15",
+     "mentions": 7
+    },
+    {
+     "date": "2026-11-16",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-17",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-18",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-19",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-21",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-22",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-23",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-24",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-25",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-26",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-27",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-28",
+     "mentions": 0
+    },
+    {
+     "date": "2026-11-29",
+     "mentions": 4
+    },
+    {
+     "date": "2026-11-30",
+     "mentions": 8
+    }
+   ],
+   "baseline": 0.6,
+   "ratio": 8.0
   }
  ],
  "notes": [
